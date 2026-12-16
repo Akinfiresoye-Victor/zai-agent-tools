@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zeno-agent-tools"
+version = "0.1.0"
+description = "A toolbox of LangChain @tool functions for AI agents"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Your Name", email = "you@example.com" }]
+dependencies = ["requests", "langchain-core"]
+
+[project.optional-dependencies]
+web     = ["beautifulsoup4", "feedparser", "youtube-transcript-api>=1.0"]
+files   = ["pypdf", "python-docx", "pandas", "openpyxl"]
+images  = ["pillow", "matplotlib", "qrcode[pil]"]
+desktop = ["pyautogui", "pyperclip", "mss", "pytesseract", "pillow", "pyttsx3", "plyer"]
+browser = ["playwright"]
+system  = ["psutil"]
+all     = ["agent-tools[web,files,images,desktop,browser,system]"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_tools"]
