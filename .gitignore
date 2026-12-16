@@ -1,0 +1,13 @@
+.env/
+__pycache__/
+*.pyc
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
+.env
+.pypirc
+agent_workspace/
+app.db
+.DS_Store
