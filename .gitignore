@@ -11,3 +11,4 @@ venv/
 agent_workspace/
 app.db
 .DS_Store
+update.md
