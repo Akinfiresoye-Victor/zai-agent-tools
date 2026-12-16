@@ -1,5 +1,11 @@
 # zai-agent-tools
 
+[![PyPI](https://img.shields.io/pypi/v/zai-agent-tools)](https://pypi.org/project/zai-agent-tools/)
+[![Python](https://img.shields.io/pypi/pyversions/zai-agent-tools)](https://pypi.org/project/zai-agent-tools/)
+[![CI](https://github.com/Akinfiresoye-Victor/zai-agent-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/Akinfiresoye-Victor/zai-agent-tools/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+
 A toolbox of ready-made [LangChain](https://python.langchain.com) `@tool` functions for AI agents. Pick the groups you need, hand them to your agent, and go.
 
 - Plain Python functions, with no agent loop included. Use them with any LangChain-compatible agent.
