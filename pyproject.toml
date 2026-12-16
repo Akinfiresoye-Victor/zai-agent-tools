@@ -4,12 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "zai-agent-tools"
-version = "0.1.1"
+version = "0.1.2"
 description = "A toolbox of LangChain @tool functions for AI agents"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Your Name", email = "you@example.com" }]
+authors = [{ name = "Akinfiresoye Victor", email = "victorakinfiresoye30@gmail.com" }]
 dependencies = ["requests", "langchain-core"]
 
 [project.optional-dependencies]
@@ -19,7 +19,12 @@ images  = ["pillow", "matplotlib", "qrcode[pil]"]
 desktop = ["pyautogui", "pyperclip", "mss", "pytesseract", "pillow", "pyttsx3", "plyer"]
 browser = ["playwright"]
 system  = ["psutil"]
-all     = ["agent-tools[web,files,images,desktop,browser,system]"]
+all     = ["zai-agent-tools[web,files,images,desktop,browser,system]"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/agent_tools"]
+
+
+[project.urls]
+Homepage = "https://github.com/Akinfiresoye-Victor/zai-agent-tools"
+Issues = "https://github.com/Akinfiresoye-Victor/zai-agent-tools/issues"
