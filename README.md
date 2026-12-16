@@ -1,4 +1,4 @@
-# agent-tools
+# zai-agent-tools
 
 A toolbox of ready-made [LangChain](https://python.langchain.com) `@tool` functions for AI agents. Pick the groups you need, hand them to your agent, and go.
 
